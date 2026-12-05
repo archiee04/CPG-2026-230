@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+pothole-env/
+pothole-ml-env/
+
+# Local data and generated event captures (do not commit GPS locations/photos)
+pothole_events/
+raw_events/
+data/
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.csv
+!labels_template.csv
+
+# Trained models and generated reports
+*.pt
+*.pth
+models/
+training_curves.png
+training_history.csv
+confusion_matrix.csv
+validation_report.txt
+training_summary.json
+
+# Local/editor files
+.DS_Store
+.env
+.vscode/
+.idea/
