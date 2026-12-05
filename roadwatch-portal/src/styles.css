@@ -1,0 +1,192 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * RoadWatch — government civic-tech design system.
+ * Navy primary, light neutral surfaces, fixed severity palette.
+ */
+
+@theme inline {
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --radius-sm: calc(var(--radius) - 3px);
+  --radius-md: calc(var(--radius) - 1px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 3px);
+  --radius-2xl: calc(var(--radius) + 6px);
+  --radius-3xl: calc(var(--radius) + 10px);
+  --radius-4xl: calc(var(--radius) + 14px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-soft: var(--primary-soft);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-surface: var(--surface);
+  --color-ring-offset-background: var(--background);
+  --color-sev-low: var(--sev-low);
+  --color-sev-low-bg: var(--sev-low-bg);
+  --color-sev-medium: var(--sev-medium);
+  --color-sev-medium-bg: var(--sev-medium-bg);
+  --color-sev-high: var(--sev-high);
+  --color-sev-high-bg: var(--sev-high-bg);
+  --color-sev-critical: var(--sev-critical);
+  --color-sev-critical-bg: var(--sev-critical-bg);
+  --color-info: var(--info);
+  --color-info-bg: var(--info-bg);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --shadow-card: 0 1px 2px 0 oklch(0.2 0.04 250 / 0.06);
+  --shadow-panel: 0 2px 10px -4px oklch(0.2 0.04 250 / 0.14);
+}
+
+:root {
+  --radius: 0.375rem;
+  --background: oklch(0.985 0.003 250);
+  --foreground: oklch(0.21 0.03 250);
+  --surface: oklch(0.968 0.005 250);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.21 0.03 250);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.21 0.03 250);
+  --primary: oklch(0.31 0.072 255);
+  --primary-foreground: oklch(0.99 0.002 250);
+  --primary-soft: oklch(0.94 0.017 255);
+  --secondary: oklch(0.955 0.006 250);
+  --secondary-foreground: oklch(0.31 0.072 255);
+  --muted: oklch(0.96 0.005 250);
+  --muted-foreground: oklch(0.5 0.022 254);
+  --accent: oklch(0.93 0.022 250);
+  --accent-foreground: oklch(0.28 0.06 255);
+  --destructive: oklch(0.53 0.19 27);
+  --destructive-foreground: oklch(0.99 0.002 250);
+  --border: oklch(0.9 0.008 250);
+  --border-strong: oklch(0.83 0.012 250);
+  --input: oklch(0.89 0.009 250);
+  --ring: oklch(0.55 0.09 250);
+  --sev-low: oklch(0.48 0.12 150);
+  --sev-low-bg: oklch(0.95 0.045 152);
+  --sev-medium: oklch(0.54 0.13 72);
+  --sev-medium-bg: oklch(0.96 0.06 85);
+  --sev-high: oklch(0.53 0.2 27);
+  --sev-high-bg: oklch(0.955 0.035 25);
+  --sev-critical: oklch(0.42 0.17 25);
+  --sev-critical-bg: oklch(0.93 0.05 22);
+  --info: oklch(0.48 0.13 250);
+  --info-bg: oklch(0.95 0.03 250);
+  --chart-1: oklch(0.31 0.072 255);
+  --chart-2: oklch(0.52 0.11 235);
+  --chart-3: oklch(0.62 0.12 200);
+  --chart-4: oklch(0.54 0.13 72);
+  --chart-5: oklch(0.53 0.2 27);
+}
+
+.dark {
+  --background: oklch(0.19 0.025 255);
+  --foreground: oklch(0.97 0.004 250);
+  --surface: oklch(0.23 0.03 255);
+  --card: oklch(0.24 0.032 255);
+  --card-foreground: oklch(0.97 0.004 250);
+  --popover: oklch(0.24 0.032 255);
+  --popover-foreground: oklch(0.97 0.004 250);
+  --primary: oklch(0.7 0.11 245);
+  --primary-foreground: oklch(0.18 0.03 255);
+  --primary-soft: oklch(0.3 0.05 255);
+  --secondary: oklch(0.29 0.035 255);
+  --secondary-foreground: oklch(0.97 0.004 250);
+  --muted: oklch(0.29 0.035 255);
+  --muted-foreground: oklch(0.72 0.02 250);
+  --accent: oklch(0.32 0.04 255);
+  --accent-foreground: oklch(0.97 0.004 250);
+  --border: oklch(1 0 0 / 12%);
+  --border-strong: oklch(1 0 0 / 22%);
+  --input: oklch(1 0 0 / 16%);
+  --ring: oklch(0.65 0.1 250);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    letter-spacing: -0.01em;
+  }
+}
+
+@utility gov-stripe {
+  background-image: linear-gradient(
+    90deg,
+    var(--sev-medium) 0 33.3%,
+    var(--card) 33.3% 66.6%,
+    var(--sev-low) 66.6% 100%
+  );
+}
+
+@utility num-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Leaflet surface tuning so the map reads as part of the portal chrome */
+.leaflet-container {
+  font-family: var(--font-sans);
+  background: var(--surface);
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-panel);
+  border: 1px solid var(--border);
+  padding: 0;
+}
+
+.leaflet-popup-content {
+  margin: 0;
+  width: 244px !important;
+}
+
+.leaflet-bar a,
+.leaflet-bar a:hover {
+  color: var(--foreground);
+  border-color: var(--border);
+}
+
+/* Leaflet panes/controls default to z-index up to 1000, which sits above
+   Radix popovers (z-50). Cap the map's stacking context so dropdowns,
+   selects, and dialogs always render in front of it. */
+.leaflet-pane,
+.leaflet-top,
+.leaflet-bottom,
+.leaflet-control {
+  z-index: 40 !important;
+}

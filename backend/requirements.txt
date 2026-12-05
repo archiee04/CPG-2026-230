@@ -1,0 +1,9 @@
+# Core API
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.7
+python-multipart>=0.0.9
+# Vision heuristic (image statistics). Only hard third-party dep of the pipeline.
+pillow>=10.3
+# Optional: real YOLOv8 detector (install separately to enable ROADWATCH_DETECTOR=yolo)
+# ultralytics>=8.3

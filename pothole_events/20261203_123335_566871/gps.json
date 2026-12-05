@@ -1,0 +1,19 @@
+{
+  "event_id": "20261203_123335_566871",
+  "trigger_time_utc": "2026-12-03T12:33:35.566+00:00",
+  "trigger_az_g": -1.081787109375,
+  "trigger_impact_g": 0.8002962654302261,
+  "lat": 30.354880666666666,
+  "lon": 76.37124833333333,
+  "speed_kmh": 0.0,
+  "utc_time": "2026-12-03T12:33:35+00:00Z",
+  "satellites": 21,
+  "fix_quality": 1,
+  "has_fix": true,
+  "gps_received_at_utc": "2026-12-03T12:33:35.201+00:00",
+  "gps_age_seconds": 0.37,
+  "frame_count": 25,
+  "imu_sample_count": 300,
+  "camera_fps_configured": 5,
+  "imu_rate_hz_configured": 100
+}
